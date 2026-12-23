@@ -133,7 +133,3 @@ Attribution and licensing
 The editorial approach is adapted from Unslop by Damir Sokolovsky (@heydamir), licensed under CC BY 4.0. The adaptation uses its audit, preserve-functionality, targeted-change and verification principles rather than its visual redesign rules.
 
 As documented in TESTING.md, the adaptation text is licensed under CC BY 4.0. A separate software licence for the extraction script and tests is not specified in the supplied package.
-
-    To pick up a draggable item, press the space bar.
-    While dragging, use the arrow keys to move the item.
-    Press space again to drop the item in its new position, or press escape to cancel.
